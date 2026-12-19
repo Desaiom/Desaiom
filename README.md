@@ -14,6 +14,7 @@ I specialize in developing comprehensive, **full-stack solutions**. My strength 
 ### 💻 Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### 🎨 Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -25,6 +26,7 @@ I specialize in developing comprehensive, **full-stack solutions**. My strength 
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### 🗄️ Database
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -49,7 +51,17 @@ I specialize in developing comprehensive, **full-stack solutions**. My strength 
 <table>
 <tr>
 
-<td width="33%" align="center">
+<td width="50%" align="center">
+
+### 🧠 DocIQ (RAG Document Intelligence)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat&logo=github)](https://github.com/Desaiom/DocIQ)
+
+**A full-stack Retrieval-Augmented Generation (RAG) application built with FastAPI, React, MongoDB, ChromaDB, LangChain, and Groq. Features PDF ingestion, semantic vector search, grounded Q&A with page-level citations, and JWT-authenticated chat sessions.**
+
+</td>
+
+<td width="50%" align="center">
 
 ### 🏨 Wanderlust
 
@@ -59,7 +71,10 @@ I specialize in developing comprehensive, **full-stack solutions**. My strength 
 
 </td>
 
-<td width="33%" align="center">
+</tr>
+<tr>
+
+<td width="50%" align="center">
 
 ### 🌤️ SkyCast
 
@@ -69,7 +84,7 @@ I specialize in developing comprehensive, **full-stack solutions**. My strength 
 
 </td>
 
-<td width="33%" align="center">
+<td width="50%" align="center">
 
 ### 📚 Smart Library Management
 
@@ -84,8 +99,6 @@ I specialize in developing comprehensive, **full-stack solutions**. My strength 
 
 </div>
 
-
-
 ## 🤝 Connect With Me
 
 <div align="center">
@@ -95,4 +108,3 @@ I specialize in developing comprehensive, **full-stack solutions**. My strength 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omdesai0305@gmail.com)
 
 </div>
-
